@@ -94,19 +94,19 @@ fun WeatherScreen() {
 
             Spacer(modifier = Modifier.height(16.dp))
 
-            // 🔥 ESTE ES EL CAMBIO IMPORTANTE
+      
             Card(
                 colors = CardDefaults.cardColors(containerColor = Color.White.copy(alpha = 0.2f)),
                 shape = RoundedCornerShape(16.dp),
                 modifier = Modifier
                     .fillMaxWidth()
-                    .weight(1f) // 👈 hace que se estire hasta abajo
+                    .weight(1f)
             ) {
                 Column(
                     modifier = Modifier
                         .fillMaxSize()
                         .padding(20.dp),
-                    verticalArrangement = Arrangement.SpaceEvenly // 👈 distribuye bonito
+                    verticalArrangement = Arrangement.SpaceEvenly 
                 ) {
                     WeekDayItem("Lun", "☀️", "28°", "22°")
                     WeekDayItem("Mar", "⛅", "27°", "21°")
